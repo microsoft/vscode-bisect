@@ -120,7 +120,7 @@ VSCode Bisect is a command-line tool that implements binary search (bisecting) f
 ## Dependencies & Ecosystem
 
 ### **Core Dependencies**
-- Node.js ≥22 required
+- Node.js `^24.14.1 || >=25.7.0` required (the releases bundling npm ≥11.10, which enforces `min-release-age` from `.npmrc`)
 - TypeScript for type safety and modern JS features
 - Node.js built-in test runner for automated testing
 - Platform-specific utilities (unzip, process management)
