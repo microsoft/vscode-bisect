@@ -29,6 +29,7 @@ extends:
   parameters:
     npmPackages:
       - name: vscode-bisect
+        nodeVersion: 24.x
 
         buildSteps:
           - script: npm ci
